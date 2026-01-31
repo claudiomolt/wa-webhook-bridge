@@ -1,0 +1,19 @@
+{
+  "name": "wa-webhook-bridge",
+  "version": "1.0.0",
+  "description": "WhatsApp Web to Webhook bridge — forwards messages in Meta Business API format",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch run src/index.ts",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.16",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.7.0"
+  }
+}
